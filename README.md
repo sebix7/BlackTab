@@ -4,4 +4,4 @@ A minimal black page. Editable in the browser.
 
 ## Live site
 
-https://sebix7.github.io/blacktab/
+https://sebix7.github.io/BlackTab/
