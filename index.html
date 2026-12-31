@@ -9,5 +9,12 @@
       html, body { font-size: 24px; }
     }
   </style>
+  <script>
+    document.addEventListener('paste', function (e) {
+      var text = e.clipboardData.getData('text/plain');
+      e.preventDefault();
+      document.execCommand('insertText', false, text);
+    });
+  </script>
 </head>
 </html>
